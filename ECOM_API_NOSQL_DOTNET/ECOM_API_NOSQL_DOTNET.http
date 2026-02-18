@@ -1,0 +1,6 @@
+@ECOM_API_NOSQL_DOTNET_HostAddress = http://localhost:5219
+
+GET {{ECOM_API_NOSQL_DOTNET_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
